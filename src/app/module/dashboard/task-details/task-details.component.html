@@ -1,0 +1,16 @@
+<h3>Task Details</h3>
+<form [formGroup]="form" (ngSubmit)="save()">
+  <div>
+    <label>Title</label>
+    <input formControlName="title" />
+  </div>
+  <div>
+    <label>Description</label>
+    <textarea formControlName="description"></textarea>
+  </div>
+  <div>
+    <label>Completed</label>
+    <input type="checkbox" formControlName="completed" />
+  </div>
+  <button type="submit">Save</button>
+</form>

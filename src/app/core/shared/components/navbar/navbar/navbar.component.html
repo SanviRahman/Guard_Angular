@@ -1,0 +1,7 @@
+<nav class="nav">
+  <div class="brand">Task Manager</div>
+  <div class="actions">
+    <span *ngIf="auth.currentUser$ | async as user">{{ user.name }}</span>
+    <button *ngIf="auth.isAuthenticated()" (click)="logout()">Logout</button>
+  </div>
+</nav>

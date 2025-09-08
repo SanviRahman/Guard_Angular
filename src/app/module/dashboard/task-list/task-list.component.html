@@ -1,0 +1,12 @@
+<h2>Tasks</h2>
+<div style="margin-bottom:12px;">
+  <input placeholder="New task title" [(ngModel)]="newTitle" />
+  <button (click)="add()">Add</button>
+</div>
+<ul>
+  <li *ngFor="let t of tasks" style="margin-bottom:8px;">
+    <input type="checkbox" [checked]="t.completed" (change)="toggle(t)" />
+    <a [routerLink]="['/dashboard/tasks', t.id]" style="margin:0 8px;">{{ t.title }}</a>
+    <button (click)="remove(t.id)">Delete</button>
+  </li>
+</ul>
